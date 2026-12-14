@@ -211,7 +211,7 @@ h1 {
 
 article p + p, .process p + p { margin-top: .8em; }
 
-/* All three samples share the body type of the quote on the left. */
+/* All three samples share one typeface, size and headline style. */
 .formats h3 {
     margin-bottom: .55em;
     font-size: 1.3em;
@@ -220,26 +220,12 @@ article p + p, .process p + p { margin-top: .8em; }
     text-wrap: balance;
 }
 
-.dateline {
-    display: flex;
-    justify-content: space-between;
-    border-bottom: 1px solid;
-    padding-bottom: .45em;
-    font-size: .92em;
-}
-
-.release h3 { margin-top: .85em; }
-
 .byline {
-    display: flex;
-    align-items: center;
-    gap: .75em;
-    font-size: .92em;
+    font-size: var(--small);
     font-weight: bold;
-    margin-bottom: 1.1em;
+    letter-spacing: -.025em;
+    margin-bottom: 1.2em;
 }
-
-.byline svg { width: 2.45em; color: var(--blue); }
 
 /* Studio */
 .process {
