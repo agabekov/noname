@@ -150,6 +150,13 @@ h1 {
 .examples .spread { margin-top: clamp(2rem, 5vw, 4rem); }
 .source { color: var(--muted); }
 
+/* The raw interview is context, not the main text: keep it at caption size. */
+.source blockquote {
+    font-size: var(--small);
+    line-height: 1.42;
+    letter-spacing: -.018em;
+}
+
 .caption, .tabs, .credit, footer p {
     font-size: var(--small);
     letter-spacing: -.025em;
@@ -163,7 +170,7 @@ h1 {
 }
 
 .caption { color: var(--ink); }
-.note { margin-top: 1.5em; font-size: .8em; letter-spacing: -.018em; }
+.note { margin-top: 1.5em; font-size: calc(var(--small) * .85); letter-spacing: -.018em; }
 
 .formats {
     display: grid;
@@ -204,24 +211,13 @@ h1 {
 
 article p + p, .process p + p { margin-top: .8em; }
 
-.column {
-    font: clamp(1.375rem, 2.35vw, 2.125rem)/1.23 var(--serif);
-    letter-spacing: -.023em;
-}
-
-.column h3 {
-    font-size: 1.55em;
-    line-height: 1.02;
-    letter-spacing: -.04em;
-    font-weight: normal;
-    margin-bottom: .5em;
+/* All three samples share the body type of the quote on the left. */
+.formats h3 {
+    margin-bottom: .55em;
+    font-size: 1.3em;
+    line-height: 1.15;
+    letter-spacing: -.03em;
     text-wrap: balance;
-}
-
-.release, .post {
-    font-size: clamp(1.0625rem, 1.7vw, 1.5rem);
-    line-height: 1.42;
-    letter-spacing: -.018em;
 }
 
 .dateline {
@@ -232,12 +228,7 @@ article p + p, .process p + p { margin-top: .8em; }
     font-size: .92em;
 }
 
-.release h3 {
-    margin-block: .85em .6em;
-    font-size: 1.3em;
-    line-height: 1.15;
-    letter-spacing: -.03em;
-}
+.release h3 { margin-top: .85em; }
 
 .byline {
     display: flex;
@@ -293,7 +284,6 @@ footer a:hover { color: var(--ink); }
     .caption { min-height: 0; margin-bottom: .7rem; }
     .note { margin-top: 1em; }
     .tabs { font-size: clamp(.9rem, 4vw, 1.125rem); margin-left: .7em; }
-    .column h3 { font-size: 1.4em; }
     .about img { width: 52%; }
     footer a { font-size: 9vw; }
 }
