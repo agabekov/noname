@@ -7,13 +7,10 @@
     <meta name="description" content="NoName — студия гострайтинга. Пишем тексты от имени руководителей и экспертов">
     <link rel="canonical" href="https://noname.daniyar.link/">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0f0f1a">
-    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#e4e6ff">
+    <meta name="color-scheme" content="light">
     <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:site_name" content="NoName">
@@ -21,15 +18,15 @@
     <meta property="og:description" content="Пишем тексты от имени руководителей и экспертов">
     <meta property="og:url" content="https://noname.daniyar.link/">
     <meta property="og:image" content="https://noname.daniyar.link/noname_logo.png">
-    <meta property="og:image:alt" content="NoName — логотип">
+    <meta property="og:image:alt" content="NoName — студия гострайтинга. Пишем так, будто это вы.">
     <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="2000">
-    <meta property="og:image:height" content="2000">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NoName — студия гострайтинга">
     <meta name="twitter:description" content="Пишем тексты от имени руководителей и экспертов">
     <meta name="twitter:image" content="https://noname.daniyar.link/noname_logo.png">
-    <meta name="twitter:image:alt" content="NoName — логотип">
+    <meta name="twitter:image:alt" content="NoName — студия гострайтинга. Пишем так, будто это вы.">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
     <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
@@ -38,88 +35,103 @@
     <link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512x512.png">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="hero">
-                <h1>NoName — студия гострайтинга</h1>
-                <p class="tagline">Мысли ваши, слова наши</p>
+    <header class="hero">
+        <div class="wrap">
+            <div class="masthead">
+                <span class="wordmark">NoName<svg viewBox="0 0 145 30" aria-hidden="true">
+                    <path d="M2 25 Q63 10 142 6 Q83 10 15 22" stroke-width="2.2"/>
+                </svg></span>
+                <span class="descriptor">Студия гострайтинга</span>
+                <a href="mailto:agabekovd@gmail.com">Написать Данияру</a>
             </div>
-        </header>
+            <h1>Пишем так,<br>будто это вы.</h1>
+            <svg class="signature" viewBox="0 0 510 465" aria-hidden="true">
+                <path class="stroke" pathLength="1" stroke-width="3"
+                    d="M74 226C145 161 256 32 251 19C243 -2 87 289 93 323C96 346 231 68 254 66C271 64 133 397 158 409C194 426 404 -11 373 16C347 38 220 244 226 270C229 286 284 173 285 190Q286 203 264 253Q321 161 308 196C275 285 362 142 342 166C306 218 355 189 370 166C388 144 353 209 379 179Q423 131 421 141"/>
+                <path class="pressure" fill="currentColor"
+                    d="M250 18C238 30 99 295 94 324C86 311 128 220 169 147Q226 39 250 18M254 66C260 86 132 393 159 409C145 370 269 86 254 66M374 14C334 49 219 244 226 270C212 250 347 24 374 14"/>
+                <path class="stroke loop" pathLength="1" stroke-width="2.5"
+                    d="M269 231C358 189 487 138 452 150C407 166 261 258 199 305C149 343 76 409 92 420C113 436 370 239 480 213"/>
+                <path class="stroke underline" pathLength="1" stroke-width="3.2"
+                    d="M12 375Q152 305 504 204Q359 244 76 361"/>
+            </svg>
+            <p class="intro">Статьи, письма и&nbsp;речи от&nbsp;имени руководителей и&nbsp;экспертов.</p>
+        </div>
+    </header>
 
-        <section class="what-we-do" id="services">
-            <div class="section-content">
-                <h2>Пишем так, будто это вы</h2>
-                <div class="description-text">
-                    <p>Тщательно изучаем ваш стиль речи, манеру общения и&nbsp;профессиональный бэкграунд. Анализируем интервью, выступления или существующие тексты. Перенимаем характерные обороты речи и&nbsp;тон.</p>
-                    <p>За каждым текстом стоит глубокое погружение в&nbsp;тему, работа с&nbsp;фактами и&nbsp;учёт контекста. В&nbsp;итоге вы&nbsp;получаете текст, который отражает именно ваш взгляд и&nbsp;звучит как ваш собственный голос&nbsp;— в&nbsp;его лучшей версии.</p>
+    <main>
+        <section class="examples wrap" aria-labelledby="examples-title">
+            <h2 id="examples-title">Что мы делаем со&nbsp;словами</h2>
+            <div class="spread">
+                <div class="source">
+                    <p class="caption">Из разговора с&nbsp;директором отеля</p>
+                    <blockquote>
+                        «Человек прилетает в&nbsp;Алматы в&nbsp;три ночи, в&nbsp;четыре он&nbsp;у&nbsp;нас.
+                        А&nbsp;в&nbsp;полдень ему уже выезжать. Ну&nbsp;какие&nbsp;же это сутки?
+                        Решили, что с&nbsp;первого сентября будем считать 24&nbsp;часа с&nbsp;момента заезда.
+                        Цена та&nbsp;же».
+                    </blockquote>
+                    <p class="note">Историю придумали для примера.</p>
+                </div>
+                <div class="formats">
+                    <div class="tabs" role="tablist" aria-label="Формат текста" hidden>
+                        <button type="button" role="tab" id="tab-column" aria-controls="column">Колонка</button>
+                        <button type="button" role="tab" id="tab-release" aria-controls="release">Пресс-релиз</button>
+                        <button type="button" role="tab" id="tab-post" aria-controls="post">Пост</button>
+                    </div>
+                    <article class="column" id="column">
+                        <h3>Почему гостиничные сутки длятся восемь часов</h3>
+                        <p>Представьте, что вы заплатили за&nbsp;сутки в&nbsp;отеле, а&nbsp;вам предложили уехать через восемь часов. Я&nbsp;бы на&nbsp;вашем месте возмутился.</p>
+                        <p>Самое неловкое в&nbsp;этой истории то, что отель мой.</p>
+                    </article>
+                    <article class="release" id="release">
+                        <div class="dateline"><strong>Пресс-релиз</strong> Алматы</div>
+                        <h3>Алматинский отель отменяет единый расчётный час</h3>
+                        <p>С&nbsp;1&nbsp;сентября гости отеля смогут пользоваться номером в&nbsp;течение 24&nbsp;часов с&nbsp;момента заселения. Стоимость проживания останется прежней.</p>
+                        <p>Раньше всем гостям нужно было освободить номер до&nbsp;полудня независимо от&nbsp;времени заезда.</p>
+                    </article>
+                    <article class="post" id="post">
+                        <div class="byline">
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <circle cx="24" cy="24" r="24" fill="currentColor"/>
+                                <path d="M34 29A13 13 0 0 1 19 12a13 13 0 1 0 15 17Z M30 11l1.6 5.4L37 18l-5.4 1.6L30 25l-1.6-5.4L23 18l5.4-1.6Z" fill="white"/>
+                            </svg>
+                            Из инстаграма директора отеля
+                        </div>
+                        <p>Прилетели в&nbsp;три ночи. В&nbsp;четыре добрались до&nbsp;отеля. В&nbsp;пять наконец уснули.</p>
+                        <p>А&nbsp;к&nbsp;двенадцати уже пора выезжать. Знакомо?</p>
+                        <p>С&nbsp;1&nbsp;сентября у&nbsp;нас иначе. Заселились в&nbsp;четыре утра? Номер ваш до&nbsp;четырёх утра следующего дня. Цена та&nbsp;же.</p>
+                    </article>
                 </div>
             </div>
-            <div class="services">
-                <ul>
-                    <li><i class="fas fa-newspaper"></i> Статьи</li>
-                    <li><i class="fas fa-microphone"></i> Интервью</li>
-                    <li><i class="fas fa-desktop"></i> Презентации</li>
-                    <li><i class="fas fa-bullhorn"></i> Пресс-релизы</li>
-                    <li><i class="fas fa-envelope"></i> Письма</li>
-                    <li><i class="fas fa-comment-dots"></i> Речи для выступлений</li>
-                </ul>
-                <p><i class="fas fa-plus-circle"></i> И&nbsp;другие форматы, где нужно написать текст от&nbsp;имени руководителя компании или эксперта.</p>
+        </section>
+
+        <section class="process spread wrap" id="services">
+            <h2>Как мы работаем</h2>
+            <div>
+                <p>Сначала разговариваем. Спрашиваем, кому вы пишете и&nbsp;что хотите сказать. Слушаем, как вы объясняете сложные вещи, где делаете паузы, как шутите.</p>
+                <p>Затем проверяем факты, собираем черновик и&nbsp;вместе с&nbsp;вами правим всё, что звучит по-чужому.</p>
+                <p class="services">Пишем статьи, интервью, презентации, пресс-релизы, письма и&nbsp;речи для выступлений.</p>
             </div>
         </section>
 
-        <section class="why-us">
-            <p>Мы&nbsp;знаем, как важно подобрать правильные слова&nbsp;— чтобы люди вам поверили и&nbsp;не&nbsp;разочаровались. И&nbsp;умеем это делать.</p>
-            <p>Делаем это анонимно&nbsp;— никому не&nbsp;рассказываем, что работали с&nbsp;вами.</p>
-        </section>
-
-        <section class="about-founder" id="about">
-            <div class="founder-photo">
-                <img src="daniyar.jpg" alt="Данияр Агабеков">
-                <div class="founder-name">
-                    <h3>Данияр Агабеков</h3>
-                    <p class="position">основатель</p>
-                    <a class="about-link" href="https://work.daniyar.link" target="_blank" rel="noopener">обо мне</a>
-                </div>
-            </div>
-            <div class="founder-bio">
-                <i class="fas fa-quote-left quote-icon"></i>
-                <p>Я&nbsp;верю, что&nbsp;каждому есть, что&nbsp;сказать. Но&nbsp;не у&nbsp;каждого есть время и&nbsp;умение хорошо выразить свои мысли письменно.</p>
-                <p>Я&nbsp;пишу тексты уже&nbsp;11&nbsp;лет, в&nbsp;том числе от&nbsp;имени первых лиц компаний, руководителей отделов и&nbsp;экспертов.</p>
-                <p>Возможно вы&nbsp;видели тексты от&nbsp;имени этих людей или&nbsp;слышали их&nbsp;на&nbsp;выступлениях. Но&nbsp;вы&nbsp;никогда не&nbsp;узнаете, что это написали не&nbsp;они. В&nbsp;этом и&nbsp;заключается моя работа.</p>
-                <p>Я&nbsp;помогу превратить ваши идеи в&nbsp;слова, которые будут звучать так, будто их&nbsp;написали вы&nbsp;сами.</p>
-            </div>
-        </section>
-
-        <section class="clients">
-            <div class="section-header">
-                <h2>Наши клиенты</h2>
-                <div class="graphic-element"></div>
-            </div>
-            <div class="clients-content">
-                <div class="confidentiality-icon">
-                    <i class="fas fa-lock"></i>
-                </div>
-                <div class="clients-text">
-                    <p>Ещё раз. Мы&nbsp;никому не&nbsp;рассказываем о&nbsp;работе с&nbsp;клиентами. Вы&nbsp;можете быть уверены, что название вашей компании никогда не&nbsp;появится на&nbsp;этой странице и&nbsp;в&nbsp;других местах.</p>
-                    <p>Мы&nbsp;глубоко уважаем конфиденциальность и&nbsp;ценим доверие, которое нам оказывают. Наш главный принцип&nbsp;— анонимность, поэтому никакого портфолио у&nbsp;нас нет.</p>
+        <section class="about" id="about">
+            <div class="wrap spread">
+                <img src="daniyar.jpg" alt="Данияр Агабеков" width="1334" height="1334" loading="lazy">
+                <div>
+                    <h2>Почему здесь нет портфолио?</h2>
+                    <p>Возможно, вы уже читали мои тексты или слышали их&nbsp;со&nbsp;сцены. Я&nbsp;не&nbsp;называю тех, для кого пишу. Даже здесь, где пара знакомых имён помогла&nbsp;бы мне найти новых клиентов.</p>
+                    <p class="credit"><a href="https://work.daniyar.link" target="_blank" rel="noopener">Данияр Агабеков</a>, основатель NoName</p>
                 </div>
             </div>
         </section>
+    </main>
 
-        <section class="cta" id="contact">
-            <h2>Давайте поработаем</h2>
-            <p>Корпорации, стартапы, эксперты — найдём подход к каждому.</p>
-            <p class="email">agabekovd@gmail.com</p>
-        </section>
-
-        <footer>
-            <div class="footer-content">
-                <div class="footer-logo">NoName</div>
-                <p class="copyright">2025</p>
-            </div>
-        </footer>
-    </div>
-
-    <script src="script.js"></script>
+    <footer id="contact">
+        <div class="wrap">
+            <p>О чём вы хотите рассказать?</p>
+            <a href="mailto:agabekovd@gmail.com">agabekovd@gmail.com</a>
+        </div>
+    </footer>
 </body>
-</html> 
+</html>
