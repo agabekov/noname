@@ -264,7 +264,8 @@ article p + p, .process p + p { margin-top: .8em; }
 .about img {
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 1;
+    border-radius: 50%;
     object-fit: cover;
 }
 
@@ -293,7 +294,7 @@ footer a:hover { color: var(--ink); }
     .note { margin-top: 1em; }
     .tabs { font-size: clamp(.9rem, 4vw, 1.125rem); margin-left: .7em; }
     .column h3 { font-size: 1.4em; }
-    .about img { width: 52%; aspect-ratio: 1; }
+    .about img { width: 52%; }
     footer a { font-size: 9vw; }
 }
 
